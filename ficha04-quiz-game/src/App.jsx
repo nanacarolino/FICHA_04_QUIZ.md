@@ -305,6 +305,7 @@ function App() {
                     <ResultScreen
                         playerName={cleanPlayerName}
                         stats={gameStats}
+                        difficulty={difficulty}
                         onReset={resetGame}
                     />
                 )}
